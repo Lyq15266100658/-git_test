@@ -15,3 +15,9 @@ git commit -m "这是第二个说明"
 然后 。git checkout 版本号 即可回溯到指定的版本中
 
 ''')
+print('git 的 用法 2 -- 上传到github')
+print('''
+git push 仓库地址url //第一次
+ 后续
+git push 即可
+''')
